@@ -19,3 +19,4 @@ At home Elias wears NO shoes: thick cream wool socks. Phone: plain dark navy bac
 Layout: the armchair and side table sit beside the fireplace on the left. Shots of Elias in the chair or of the side table have ONLY the indigo brick wall behind them, lit by amber firelight from the left; never the window. Window shots are standing shots only.
 Trousers are long and cover the sock tops; only the feet of the socks show.
 Time passes through each episode: first half warm golden dusk and firelight; second half clear starry night through the window.
+Wardrobe (overrides earlier lines): long, oversized dusty indigo hoodie whose hem hangs below the hips and fully covers his backside; loose, baggy, comfortable BLACK sweatpants. Face: short, neat, dark goatee (small chin beard joined to a thin mustache, clean cheeks) in every frame where his face shows.
