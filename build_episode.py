@@ -20,6 +20,7 @@ K=Kokoro(os.path.join(HERE,'kokoro-v1.0.onnx'),os.path.join(HERE,'voices-v1.0.bi
 def synth(speed):
     out=[]
     for t in lines:
+        for a_,b_ in ep.get('pronounce',{}).items(): t=t.replace(a_,b_)
         s,_=K.create(t,voice='bm_george',speed=speed,lang='en-gb'); idx=np.where(np.abs(s)>0.012)[0]
         s=s[max(0,idx[0]-200):idx[-1]+600] if len(idx) else s; out.append(s)
     return out
