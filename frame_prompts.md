@@ -15,3 +15,4 @@ Loft (Elias is an introvert; quiet, uncluttered): high ceiling with exposed wood
 CONTINUITY RULE: the fireplace, record player, plants and rug may appear ONLY in the single wide establishing frame. Every other frame is a medium or close shot whose background is only the window (or dim indigo), so furniture cannot drift between frames.
 STORY RULE: every frame must show what its caption lines say (if the line mentions the phone, the phone is in the frame).
 Elias: warm medium-brown skin; a very large, tall, voluminous, fluffy cloud of loose defined dark brown curls, nearly as wide as his shoulders, from every angle including behind; dusty indigo hoodie; dark trousers.
+At home Elias wears NO shoes: thick cream wool socks. Phone: plain dark navy back with exactly ONE small round camera lens. Expression: calm and neutral, never smiling. When he looks out, his head is turned toward the window.
