@@ -6,3 +6,6 @@ SIX SHOTS per episode, one per scene, in story order:
 4 turning point, a small human gesture 5 quiet profile moment, softening 6 wide hopeful shot, light lifting, lower third calm and empty.
 Interiors may change (office, corner store, subway, kitchen, night street) but palette, paper grain and Elias's look never change.
 Avoid readable text in images (screens, notes, signs must be unreadable scribbles).
+
+## LOCKED ROOM (use in every frame of every episode)
+Cozy loft: tall wooden bookshelf with trailing green plant on the left wall; dusty blue-grey armchair with dusty-rose knitted throw and rose cushion; small round wooden side table with cream-shaded lamp; one large floor-to-ceiling window with thin dark indigo frame showing snowy winter dusk, wide river separating a snow-dusted town (near bank) from a distant castle and tall buildings (far bank), peach and lavender clouds; wooden floor with woven rug. NO desk. Mug: cream ceramic with blue leaf-vine pattern, plain round handle always on the RIGHT. Elias: one consistent warm medium-brown skin tone, full fluffy dark brown curls, dusty indigo hoodie, dark trousers.
