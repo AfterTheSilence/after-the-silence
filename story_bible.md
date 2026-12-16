@@ -6,7 +6,7 @@ Every episode is 45-60 seconds, 9:16, calm male narrator, one honest feeling, on
 Tone: quiet, specific, never preachy. No "grind", no "level up", no hustle slogans, no money or trading advice.
 
 ## Elias (never change)
-- 24, warm medium-brown skin, short dark tight curly hair, slim.
+- 24, warm medium-brown skin, a full, voluminous head of loose, defined dark brown curls (big, fluffy, rounded, natural volume), slim.
 - Dusty indigo hoodie, dark trousers, no logos. Slightly tired kind eyes.
 - Lives alone in a small apartment: one big window onto a city at dusk, a bookshelf, a plant, a warm table lamp, a worn couch with a knit blanket.
 - Recurring props: steaming cup, folded handwritten note, phone turned face down.
