@@ -8,4 +8,9 @@ Interiors may change (office, corner store, subway, kitchen, night street) but p
 Avoid readable text in images (screens, notes, signs must be unreadable scribbles).
 
 ## LOCKED ROOM (use in every frame of every episode)
-Cozy loft: tall wooden bookshelf with trailing green plant on the left wall; dusty blue-grey armchair with dusty-rose knitted throw and rose cushion; small round wooden side table with cream-shaded lamp; one large floor-to-ceiling window with thin dark indigo frame showing snowy winter dusk, wide river separating a snow-dusted town (near bank) from a distant castle and tall buildings (far bank), peach and lavender clouds; wooden floor with woven rug. NO desk. Mug: cream ceramic with blue leaf-vine pattern, plain round handle always on the RIGHT. Elias: one consistent warm medium-brown skin tone, full fluffy dark brown curls, dusty indigo hoodie, dark trousers.
+Palette: deep indigo, dusty blue, warm amber, cream. NO pink, rose or magenta anywhere.
+Composition: symmetrical, straight-on, centered subject.
+Room: one large window with thin dark indigo frame centered on the back wall; winter dusk view of a wide river (no bridge), snow-dusted town with amber windows on the near bank, a castle on a low hill and a few tall buildings on the far bank. Dusty blue-grey armchair with a CREAM oatmeal knitted throw. Small round wooden side table. Mug: cream ceramic with blue leaf-vine pattern, plain round handle on the RIGHT. No desk.
+CONTINUITY RULE: the bookshelves, lamp and rug may appear ONLY in the single wide establishing frame. Every other frame is a medium or close shot whose background is only the window (or dim indigo), so furniture cannot drift between frames.
+STORY RULE: every frame must show what its caption lines say (if the line mentions the phone, the phone is in the frame).
+Elias: warm medium-brown skin; a very large, tall, voluminous, fluffy cloud of loose defined dark brown curls, nearly as wide as his shoulders, from every angle including behind; dusty indigo hoodie; dark trousers.
