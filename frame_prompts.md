@@ -16,3 +16,6 @@ CONTINUITY RULE: the fireplace, record player, plants and rug may appear ONLY in
 STORY RULE: every frame must show what its caption lines say (if the line mentions the phone, the phone is in the frame).
 Elias: warm medium-brown skin; a very large, tall, voluminous, fluffy cloud of loose defined dark brown curls, nearly as wide as his shoulders, from every angle including behind; dusty indigo hoodie; dark trousers.
 At home Elias wears NO shoes: thick cream wool socks. Phone: plain dark navy back with exactly ONE small round camera lens. Expression: calm and neutral, never smiling. When he looks out, his head is turned toward the window.
+Layout: the armchair and side table sit beside the fireplace on the left. Shots of Elias in the chair or of the side table have ONLY the indigo brick wall behind them, lit by amber firelight from the left; never the window. Window shots are standing shots only.
+Trousers are long and cover the sock tops; only the feet of the socks show.
+Time passes through each episode: first half warm golden dusk and firelight; second half clear starry night through the window.
