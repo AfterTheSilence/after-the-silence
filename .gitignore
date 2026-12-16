@@ -1,0 +1,6 @@
+*.onnx
+*.bin
+*.mp4
+*.png
+test.log
+test_frames/
