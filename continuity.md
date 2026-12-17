@@ -3,3 +3,5 @@
 Elias at the window, phone, steaming cup, handwritten note. Line: "You are not behind. You are becoming."
 ## Ep 002 - The Group Chat (2026-12-17)
 Elias mutes a six-friend group chat full of plans he isn't part of; types and deletes three words; watches the city windows light up. Next morning he skips the thread and texts Dre first: "Come through Thursday. I'll put a record on. I miss this." Dre is an old friend Elias is reconnecting with; they share music (records). Props: phone, steaming mug (handle right), window, record player. Line: "Be the one who reaches first."
+## Ep 003 - Seven Dollars (2026-12-18)
+Elias at a corner-store register at dusk with milk and bread; the screen says seven dollars, he isn't sure he has it; card goes through, face goes hot anyway. Walks home in snow, shame a step behind. That night in the armchair he writes every amount and name in one plain list with a pen and the folded note. Feelings only, no financial advice. Props: card, folded note, pen, mug. Line: "You can face it one plain line at a time."
