@@ -26,7 +26,8 @@ In the wide establishing frame Elias must be large enough, and turned enough tow
 ## REVIEW BEFORE RENDERING (mandatory, every episode)
 1. LINE TO SHOT: the builder splits the lines evenly over 6 shots (11 lines = 2,2,2,2,2,1). Write the lines so each pair is literally shown by its shot. Never let "on the walk home" play over the register or "in the armchair" play over the street (this went wrong in Ep 3).
 2. SHADOWS: never draw a metaphor (shame, fear, the past) as a figure. No ghost, silhouette, second person or outlined shadow beside Elias (this went wrong in Ep 3). Add to every prompt: "All shadows soft, natural and consistent with the light source; no dark outlines, halos or silhouettes; only one figure."
-3. Open every frame at full size and zoom in on: goatee (chin only, smooth cheeks and jaw sides), hands and fingers, mug (blue leaf pattern, handle right, also in the wide shot), sock feet showing below long trousers, hoodie hem below the hips, no pink or red glow on clothing, light direction.
+3. Every arm must connect to its hand (count hands), the mug has exactly ONE handle, and no headphones when a record is playing.
+3b. Open every frame at full size and zoom in on: goatee (chin only, smooth cheeks and jaw sides), hands and fingers, mug (blue leaf pattern, handle right, also in the wide shot), sock feet showing below long trousers, hoodie hem below the hips, no pink or red glow on clothing, light direction.
 4. Regenerate a frame that fails, at most 2 extra generations per episode. Then view 12 stills across the finished video.
 5. Add one row to figma_credits.md with the number of images generated.
 6. DIALOGUE: before generating any frame, run `python3 -I check_script.py epNNN.json` and reread all lines aloud in order. No content word may appear twice in the episode unless the repetition is clearly deliberate and strong; reword until clean. Pay most attention to the last three lines.
