@@ -9,4 +9,4 @@ Plan seen on 2026-12-22: Starter team, Full seat. If a generate_image call fails
 | 2026-12-16 | Ep 2 v2 to v4 | 8 | ~71 |
 | 2026-12-17 | Ep 3 (daily task) | 6 (assumed) | ~77 |
 | 2026-12-22 | Ep 4 | 7 | ~84 |
-| 2026-12-22 | Ep 5 | 8 | ~92 |
+| 2026-12-22 | Ep 5 | 11 (8 + 3 redone) | ~95 |

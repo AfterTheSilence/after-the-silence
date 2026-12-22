@@ -31,3 +31,15 @@ In the wide establishing frame Elias must be large enough, and turned enough tow
 4. Regenerate a frame that fails, at most 2 extra generations per episode. Then view 12 stills across the finished video.
 5. Add one row to figma_credits.md with the number of images generated.
 6. DIALOGUE: before generating any frame, run `python3 -I check_script.py epNNN.json` and reread all lines aloud in order. No content word may appear twice in the episode unless the repetition is clearly deliberate and strong; reword until clean. Pay most attention to the last three lines.
+
+## FOURTH WALL (mandatory, every frame, every character)
+No character ever looks at the viewer, background people included. Eyes go to the object in hand, the floor, the window, the screen or another person. Prefer profile, three-quarter or from behind. Add to every prompt: "he never looks at the viewer, no eye contact". Zoom in on the eyes of every visible face; regenerate if the gaze meets the camera. (Overrides "turned toward the viewer" in earlier lines: turn him only enough to show the goatee, with the eyes elsewhere.)
+
+## WARDROBE BY PLACE (overrides every earlier wardrobe line)
+The indigo hoodie, baggy black sweatpants and cream socks are HOME clothes only. Dress him for where he is, keep one outfit for all shots of the same outing, and show the change when he gets home.
+- Office job and commute: open charcoal wool overcoat, crisp pale blue button-up shirt, plain navy tie, tailored charcoal trousers, dark belt, dark leather shoes, dark leather messenger bag, cream badge clipped to the shirt pocket. At the desk the overcoat hangs on the chair.
+- Interview or important meeting: charcoal suit jacket over the same shirt and navy tie.
+- Networking event or dinner out: dark navy knit sweater over a collared shirt, charcoal trousers, leather shoes, overcoat outdoors.
+- Errands, walks, casual visits, Mom's: charcoal overcoat or dark navy winter jacket, cream knit sweater, dark jeans, dark boots.
+- Bed or early morning at home, evenings at home, his store, trading: home clothes.
+Outdoors in winter he always wears a coat. Goatee, curls and skin tone never change.
