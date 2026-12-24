@@ -12,3 +12,4 @@ Plan seen on 2026-12-22: Starter team, Full seat. If a generate_image call fails
 | 2026-12-22 | Ep 5 | 11 (8 + 3 redone) | ~95 |
 | 2026-12-22 | Ep 6 | 6 | ~101 |
 | 2026-12-23 | Ep 7 | 6 | ~107 |
+| 2026-12-24 | Ep 8 | 6 | ~113 |
